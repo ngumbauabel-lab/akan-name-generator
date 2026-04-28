@@ -1,0 +1,127 @@
+:root {
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --text: #22303c;
+    --muted: #0d3f70;
+    --border: #090a0b;
+    --primary: #2d8cff;
+    --primary-hover: #1f6ee0;
+    --radius: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg, #e1e4e7 0%, #dddfe1 100%);
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.container {
+    width: min(480px, 100%);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 24px 80px rgba(34, 48, 60, 0.08);
+    padding: 32px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+h1 {
+    margin: 0 0 12px;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    letter-spacing: -0.04em;
+}
+
+p {
+    margin: 0;
+    color: var(--muted);
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+form {
+    display: grid;
+    gap: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+input,
+select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #eff1f3;
+    color: var(--text);
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(45, 140, 255, 0.12);
+}
+
+button {
+    width: 100%;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 12px;
+    background: var(--primary);
+    color: rgb(31, 24, 24);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover,
+button:focus-visible {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.result {
+    margin-top: 24px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: #dfe1e3;
+    border: 1px solid rgba(45, 140, 255, 0.12);
+    color: var(--text);
+    font-size: 1rem;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+@media (max-width: 520px) {
+    .container {
+        padding: 24px;
+    }
+}
+section{
+    border: 2px solid color( rgb(226, 226, 234));
+}
